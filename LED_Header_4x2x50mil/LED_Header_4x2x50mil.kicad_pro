@@ -724,6 +724,30 @@
           "label": "Voltage Rated",
           "name": "Voltage Rated",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Purchase URL 2",
+          "name": "Purchase URL 2",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase URL",
+          "name": "Purchase URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey PN",
+          "name": "DigiKey PN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
         }
       ],
       "filter_string": "",
